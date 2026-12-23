@@ -176,3 +176,39 @@ footer a,footer span{flex:none}
 .policy h1{font-size:clamp(22px,7vw,56px);margin-bottom:24px}
 .policy h2{font-size:26px;margin:32px 0 12px}
 .policy a{color:#175ced;text-decoration:underline}
+
+.header-tools{display:flex;align-items:center;gap:12px}
+.theme{display:grid;place-items:center;width:40px;height:40px;border:1px solid #c9d4e5;border-radius:50%;color:#16345f}
+.theme:hover{background:#e8f2ff}
+.theme svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun,.dark .moon{display:none}
+.dark .sun{display:block}
+.dark{color-scheme:dark;background:#080e19}
+.dark body{background:#080e19;color:#e5edf9}
+.dark .sky{background:radial-gradient(ellipse at 86% 44%,#113364,transparent 58%),linear-gradient(120deg,#09101d,#0a172b)}
+.dark canvas{opacity:.63}
+.dark p,.dark .note,.dark figcaption{color:#afc0d8}
+.dark :is(em,small,.note b,.card span,.policy a,nav a:hover,footer a:hover){color:#62caff}
+.dark .theme,.dark .telegram{border-color:#33465e}
+.dark .theme{color:#ffd580;background:#152237}
+.dark .theme:hover,.dark .b1{background:#20334f}
+.dark .b0{background:#195edb}
+.dark .visual .zoom{box-shadow:0 24px 55px #0007,0 0 0 1px #5585b655}
+.dark .card,.dark .plans article,.dark #faq details{background:#111d30;border-color:#233750}
+.dark .card:last-child,.dark .plans article:nth-child(2){background:linear-gradient(135deg,#102740,#143357);border-color:#24517d}
+.dark .plans article:last-child{background:linear-gradient(130deg,#10285c,#1549ac)}
+.dark .plan-top i,.dark #faq summary:after{background:#203854;color:#84d5ff}
+.dark #faq details:is(:hover,[open]){background:#172942;border-color:#305075}
+.dark #faq details[open] summary:after{background:#2261ce;color:white}
+.dark footer{background:#070c15}
+@media(max-width:940px){
+ .header-tools{margin-left:auto;margin-right:14px;gap:9px}
+ .header-tools .telegram{margin:0}
+ .theme{width:36px;height:36px}
+ .dark nav{background:#101b2c}
+}
+@media(max-width:390px){
+ .header-tools{gap:6px;margin-right:8px}
+ .header-tools .telegram{padding:7px 9px;font-size:13px}
+ .brand{gap:4px;font-size:21px}
+}
