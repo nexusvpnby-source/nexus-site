@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://nexusvpnby-source.github.io/nexus-site/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url><loc>https://nexusvpnby-source.github.io/nexus-site/</loc></url>
+<url><loc>https://nexusvpnby-source.github.io/nexus-site/nexus-vpn/</loc></url>
+<url><loc>https://nexusvpnby-source.github.io/nexus-site/nexus-esim/</loc></url>
 </urlset>
